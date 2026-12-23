@@ -30,14 +30,49 @@
     }
 }
 
+@media only screen and (max-width: 767px){
+    .site-banner{
+        min-height: 700px;
+        padding: 6rem 0 5rem;
+        background-position: 59% center;
+    }
+    .site-banner::before{
+        background:
+            linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.88) 45%, rgba(255,255,255,.54) 100%),
+            linear-gradient(0deg, rgba(255,255,255,.35), transparent 35%);
+    }
+    .site-banner .site-title{
+        max-width: 540px;
+    }
+    .site-banner .site-title h1{
+        font-size: clamp(3.25rem, 12vw, 5.2rem);
+    }
+    .site-banner .hero-canvas-label{
+        top: 1.5rem;
+        right: 5%;
+        font-size: .58rem;
+    }
+    .site-banner .hero-scroll{
+        bottom: 1.4rem;
+    }
+}
+
 /* if the viewport is equal to 792px or less */
 @media only screen and (max-width: 792px){
     .site-main .about-area .about-title h2 > span{
         font-size:31px;
-        letter-spacing:10px;
+        letter-spacing:2px;
     }
     .site-main .about-area .about-title p{
         padding:0%;
+    }
+    .site-main .skills-area .skills-title h1,
+    .site-main .project-area .project-title h1{
+        font-size:31px;
+        letter-spacing:3px;
+    }
+    .site-main .project-area{
+        padding:2rem 1rem;
     }
     .site-main .project-area .button-group button{
         font:normal 500 16px/30px var(--roboto);
@@ -45,6 +80,27 @@
     .site-main .project-area .grid .my-projects > .title h4{
         font:normal 500 16px/30px var(--roboto);
         padding:0%;
+    }
+}
+
+@media only screen and (max-width: 420px){
+    .site-banner{
+        min-height: 650px;
+        background-position: 60% center;
+    }
+    .site-banner .site-title h4{
+        max-width: 290px;
+        letter-spacing: .12em;
+    }
+    .site-banner .hero-description{
+        max-width: 300px;
+        font-size: .93rem;
+    }
+    .site-banner .site-buttons .d-flex{
+        gap: .55rem;
+    }
+    .site-banner .button.primary-button{
+        padding: .8rem .9rem;
     }
 }
 
@@ -66,4 +122,59 @@
         padding:0%;
     }
 
+}
+
+@media only screen and (max-width: 792px){
+    .site-main .about-area,
+    .site-main .skills-area,
+    .site-main .project-area{
+        padding: 4.5rem 1rem;
+    }
+    .site-main .about-area .about-title h2 > span{
+        font-family: 'Joan', Georgia, serif;
+        font-size: clamp(2.35rem, 8vw, 3.3rem);
+        line-height: 1.06;
+        letter-spacing: -.03em;
+    }
+    .site-main .skills-area .skills-title h1,
+    .site-main .project-area .project-title h1{
+        font-family: 'Joan', Georgia, serif;
+        font-size: clamp(2.6rem, 8vw, 3.6rem);
+        line-height: 1.05;
+        letter-spacing: -.03em;
+    }
+    .site-main .skills-area .skills{
+        min-height: 0;
+        margin: .5rem 0;
+    }
+    .site-main .project-area .button-group{
+        gap: .45rem;
+    }
+    .site-main .project-area .button-group button,
+    .site-main .project-area .button-group button + button{
+        padding: .65rem .8rem;
+        font-size: .73rem;
+    }
+}
+
+@media only screen and (max-width: 480px){
+    .site-banner{
+        --hero-accent: #19746f;
+        --hero-accent-secondary: #c56b4f;
+    }
+    .site-banner .hero-eyebrow{
+        font-size: .65rem;
+        letter-spacing: .13em;
+    }
+    .site-banner .hero-theme-picker{
+        margin-top: 1.5rem;
+    }
+    .site-main .about-area .about-image > img{
+        width: min(100%, 22rem);
+        border-width: 5px;
+        box-shadow: 0 18px 42px rgba(24,37,34,.15), 8px 8px 0 rgba(25,116,111,.14);
+    }
+    .footer-basic .social > a{
+        margin: 0 5px;
+    }
 }
