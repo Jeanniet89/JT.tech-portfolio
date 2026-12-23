@@ -25,21 +25,37 @@
 </head>
 <body>
     <!-- =================================== Banner ======================================= -->
-    <section class="site-banner jumbotron jumbotron-fluid" style="margin-bottom:0">
-        <div class="container">
-         <div class="site-title">
-             <h3 class="title-text">Hey!</h3>
-             <h1 class="title-text text-uppercase">I'm Jeannie.</h1>
-             <h4 class="title-text text-uppercase">Full Stack Web Developer</h4>
-             <div class="site-buttons">
-                 <div class="d-flex flex-row flex-wrap">
-                     <a href="mailto:jeanniet89@gmail.com" rel="noopener noreferrer" target="_blank" class="btn button primary-button text-uppercase" type="button" role="button"aria-label="email">Hire me</a>
-                     <a href="https://docs.google.com/document/d/1qNkhrYK5gTDhB-iHQyVLz2-z49nv2do8q_L_cEBHdG8/edit?usp=sharing" rel="noopener noreferrer" target="_blank" class="btn button primary-button text-uppercase" type="button" role="button" aria-label="file">Get cv</a>                
-                     </div>
-             </div>
-         </div>
+    <section class="site-banner jumbotron jumbotron-fluid" style="margin-bottom:0" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-pointer-glow" aria-hidden="true"></div>
+        <div class="hero-canvas-label" aria-hidden="true">
+            <span class="hero-canvas-indicator"></span>
+            J.TECH <span class="hero-label-divider">/</span> PORTFOLIO
         </div>
-     </section>
+        <div class="container">
+            <div class="site-title">
+                <p class="hero-eyebrow"><span></span> Design <b>/</b> Build <b>/</b> Develop</p>
+                <h3 class="title-text">Hey!</h3>
+                <h1 class="title-text text-uppercase" id="hero-title">I'm <span>Jeannie.</span></h1>
+                <h4 class="title-text text-uppercase">Full Stack Web Developer</h4>
+                <p class="hero-description">Bringing thoughtful design and full-stack development together.</p>
+                <div class="site-buttons">
+                    <div class="d-flex flex-row flex-wrap">
+                        <a href="mailto:jeanniet89@gmail.com" rel="noopener noreferrer" target="_blank" class="btn button primary-button text-uppercase" aria-label="Email Jeannie">Hire me <span aria-hidden="true">↗</span></a>
+                        <a href="https://docs.google.com/document/d/1qNkhrYK5gTDhB-iHQyVLz2-z49nv2do8q_L_cEBHdG8/edit?usp=sharing" rel="noopener noreferrer" target="_blank" class="btn button primary-button text-uppercase" aria-label="Open Jeannie's CV">Get cv <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="hero-theme-picker" role="group" aria-label="Choose hero accent colour">
+                    <span class="hero-theme-label">ACCENT</span>
+                    <button class="hero-theme-swatch" type="button" aria-label="Teal accent" aria-pressed="true" data-accent="#19746f" data-accent-secondary="#c56b4f"><span></span></button>
+                    <button class="hero-theme-swatch" type="button" aria-label="Aqua accent" aria-pressed="false" data-accent="#168da5" data-accent-secondary="#55c9d8"><span></span></button>
+                    <button class="hero-theme-swatch" type="button" aria-label="Coral accent" aria-pressed="false" data-accent="#b9654c" data-accent-secondary="#edaa6c"><span></span></button>
+                    <button class="hero-theme-swatch" type="button" aria-label="Olive accent" aria-pressed="false" data-accent="#708837" data-accent-secondary="#bbc66a"><span></span></button>
+                </div>
+            </div>
+        </div>
+        <a class="hero-scroll" href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+    </section>
 <!-- =================================== Main Area Starts ======================================= -->
 <main class="site-main">
 
@@ -49,10 +65,10 @@
             <nav class="navbar navbar-expand-sm navbar-light">
                 <!-- <a class="navbar-brand" href="#"><img src="./img/jtechLogo.png" alt="logo" style="width:12rem;"></a> -->
                     <!-- Toggler/collapsible Button -->
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar" aria-label="Toggle navigation" aria-controls="collapsibleNavbar" aria-expanded="false">
                   <span class="navbar-toggler-icon"></span>
                 </button>
-                
+
                      <!-- Navbar links -->
                 <div class="collapse navbar-collapse justify-content-center" id="collapsibleNavbar">
                   <ul class="nav navbar-nav">
@@ -64,12 +80,12 @@
                     </li>
                     <li class="nav-item">
                       <a class="nav-link" href="#skills"><i class="fa-solid fa-puzzle-piece"></i>Skills</a>
-                    </li>   
+                    </li>
                      <li class="nav-item">
                       <a class="nav-link" href="#projects"><i class="fa-solid fa-code-pull-request"></i>Projects</a>
                     </li>
                   </ul>
-                </div>  
+                </div>
               </nav>
         </div>
     </header>
@@ -89,15 +105,15 @@
                     <span>myself</span>
                 </h2>
                 <div class="paragraph text-align">
-                    <p class="para"> 
+                    <p class="para">
                         My name is Jeannie Torres, I am a Full Stack web Developer with a passion for front end designs.
                         I'm currently working within the Jamstack; connecting dynamic React front-ends
                         to flexible & scalable content management systems.
                     </p>
                     <p class="para">
-                        As a developer I am persistent, passionate, & eager to continue growing in the field. 
+                        As a developer I am persistent, passionate, & eager to continue growing in the field.
                         After spending over 6 years as an account manager; I realized that it was not the right path for me.
-                        I strive for challenge & mental stimulation to keep myself motivated, 
+                        I strive for challenge & mental stimulation to keep myself motivated,
                         which is why I fell in love with software development & ultimately found my calling.
                     </p>
                 </div>
@@ -150,7 +166,7 @@
                         <div class="card-body text-center">
                             <h5 class="card-title text-uppercase font-roboto">Javascript</h5>
                             <p class="card-text text-secondary">
-                                Implemented the front-end logic that defines the behavior of the visual elements of a web application.   
+                                Implemented the front-end logic that defines the behavior of the visual elements of a web application.
                             </p>
                         </div>
                     </div>
@@ -219,12 +235,12 @@
                        <div class="card-body text-center">
                            <h5 class="card-title text-uppercase font-roboto">WordPress Developer</h5>
                            <p class="card-text text-secondary">
-                            Well versed in the infrastructure and ecosystem of the WordPress platform. 
+                            Well versed in the infrastructure and ecosystem of the WordPress platform.
                            </p>
                        </div>
                    </div>
                </div>
-           </div>  
+           </div>
         </div>
     </div>
 </section>
@@ -245,7 +261,7 @@
             <div class="col-lg-3 col-md-6 col-sm-12 element-item portfolio">
                 <div class="my-projects">
                     <div class="img">
-                        <a class="test-popup-link" href="img/Got-tech.png"> 
+                        <a class="test-popup-link" href="img/Got-tech.png">
                             <img class="img-fluid" src="img/Got-tech.png" alt="Portfolio1">
                         </a>
                     </div>
@@ -260,7 +276,7 @@
             <div class="col-lg-3 col-md-6 col-sm-12 element-item portfolio">
                 <div class="my-projects">
                     <div class="img">
-                        <a class="test-popup-link" href="img/cuentaapp.png"> 
+                        <a class="test-popup-link" href="img/cuentaapp.png">
                             <img class="img-fluid" src="img/cuentaapp.png" alt="Portfolio2">
                         </a>
                     </div>
@@ -275,7 +291,7 @@
             <div class="col-lg-3 col-md-6 col-sm-12 element-item wordpress">
                 <div class="my-projects">
                     <div class="img">
-                        <a class="test-popup-link" href="./img/RnRwordpress.png"> 
+                        <a class="test-popup-link" href="./img/RnRwordpress.png">
                             <img class="img-fluid" src="./img/RnRwordpress.png" alt="WordPress1">
                         </a>
                     </div>
@@ -290,7 +306,7 @@
             <div class="col-lg-3 col-md-6 col-sm-12 element-item wordpress">
                 <div class="my-projects">
                     <div class="img">
-                        <a class="test-popup-link" href="img/dlabsteam2.png">                         
+                        <a class="test-popup-link" href="img/dlabsteam2.png">
                             <img class="img-fluid" src="img/dlabsteam2.png" alt="WordPress2">
                         </a>
                     </div>
@@ -338,16 +354,16 @@
             </p>
         </div>
     </footer>
-</div>       
+</div>
         <!-- jQuery library -->
         <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.slim.min.js"></script>
-        
+
         <!-- Popper JS -->
         <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-        
+
         <!-- Latest compiled JavaScript -->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
-        
+
         <!--isotope js file -->
         <script src="./vendor/isotope/isotope.min.js"></script>
 
